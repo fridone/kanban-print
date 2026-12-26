@@ -1,0 +1,9 @@
+{
+	"id": "kanban-print",
+	"name": "Kanban Print",
+	"version": "1.0.0",
+	"minAppVersion": "1.16.2",
+	"description": "Print boards made with the Kanban plugin, or save them as PDF, with the columns side by side.",
+	"author": "FriDone",
+	"isDesktopOnly": true
+}
