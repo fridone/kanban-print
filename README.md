@@ -37,7 +37,7 @@ Cards are moved to the next page instead of being cut in half. Only a card talle
 - Emoji keep their colours in black and white.
 - An embedded PDF, canvas or base is printed as its file name.
 - Folded parts of a card, such as a closed callout, are printed folded.
-- Desktop only. Tested on macOS with Obsidian 1.16.2. It has not been tested on Windows or Linux yet; please report what you find.
+- **For Mac, Windows and Linux.** Save as PDF is tested on all three. Print is tested on Mac so far. Using Windows or Linux? Try it and tell us how it goes!
 - **Print** needs a printer set up on your computer. Without one, use **Save as PDF**.
 
 ## Changes
