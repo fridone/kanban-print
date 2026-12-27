@@ -34,8 +34,15 @@ Cards are moved to the next page instead of being cut in half. Only a card talle
 - Archived cards are not printed.
 - Dates and times are printed as plain text.
 - Card and tag colours from your theme are not printed.
+- Emoji keep their colours in black and white.
+- An embedded PDF, canvas or base is printed as its file name.
+- Folded parts of a card, such as a closed callout, are printed folded.
 - Desktop only. Tested on macOS with Obsidian 1.16.2. It has not been tested on Windows or Linux yet; please report what you find.
 - **Print** needs a printer set up on your computer. Without one, use **Save as PDF**.
+
+## Changes
+
+- **1.0.1**: Fixed text, table rows and lines of code that could be missing from the saved PDF. On a Mac, the standard font now prints as Helvetica Neue, because the system font changes its spacing on paper. Wide tables and formulas are now made smaller to fit their card. Formulas print correctly, and long numbered lists keep their numbers on the next page. Dates print as plain text when the date or time trigger was changed in the Kanban plugin. A message now appears if something is still too large and may be cut off.
 
 ## Privacy
 
